@@ -1375,8 +1375,7 @@ footer {
         gap: 16px;
     }
 }
-
-/* ========================= SMALL MOBILE ========================= */
+ 
 @media (max-width: 480px) {
     .container {
         padding-inline: 16px;
@@ -1409,4 +1408,23 @@ footer {
         letter-spacing: 1px;
         padding: 0 12px;
     }
+}
+
+header {
+    height: var(--header-h);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: var(--bg-secondary);
+    display: flex;
+    justify-content: space-between;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        position: static;
+    }
+
 }
